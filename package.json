@@ -1,0 +1,28 @@
+{
+  "name": "comidas-prisma-sql",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+    "prisma": {
+    "seed": "node prisma/seed.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "PRISMA",
+    "SQL",
+    "COMIDAS"
+  ],
+  "author": "Maria Eduarda",
+  "license": "MIT",
+  "description": "criação projeto de um aplicativo de comidas com a integração do prisma",
+  "dependencies": {
+    "@prisma/client": "^6.18.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "prisma": "^6.18.0"
+  }
+}
