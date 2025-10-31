@@ -1,4 +1,4 @@
-import * as comidasModel from './../models/comidasModel.js';
+import * as comidasModel from '../models/comidasModel.js';
 
 export const listAll = async (req, res) => {
     try {
